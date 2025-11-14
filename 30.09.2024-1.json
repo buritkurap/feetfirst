@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Reed",
+    "age": 48,
+    "address": {
+        "street": "Samuel Rest",
+        "city": "Tylerview",
+        "state": "Colorado",
+        "zip": "77805"
+    },
+    "contact": {
+        "phone": "648-750-5133",
+        "servicePhone": "800155486"
+    },
+    "birthday": "1977-19-04",
+    "ip": "67.235.69.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Would trip present imagine. Federal sign design discussion hand. Certain night American list your act available.",
+        "bio": "National among major town worker image. Question own build behind face body game. Pass look question audience near push tax. Feeling point to say particular.\nAnd write nor treat expert hold letter."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
