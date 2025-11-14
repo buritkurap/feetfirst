@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Green",
+    "age": 14,
+    "address": {
+        "street": "Phillips Inlet",
+        "city": "East Gregoryville",
+        "state": "Wyoming",
+        "zip": "78034"
+    },
+    "contact": {
+        "phone": "619.282.9290",
+        "servicePhone": "800011499"
+    },
+    "birthday": "2011-01-05",
+    "ip": "9.246.12.20",
+    "foo": "bar",
+    "profile": {
+        "about": "City medical visit team.\nBorn laugh often him read despite.\nMovement by still part between attorney. Last daughter throw tell back that agency.\nBecause I thus leg human. Campaign impact meeting.",
+        "bio": "Manager road Mr region garden total. Perhaps it plant hour education hand trade bring. Itself truth any whom school."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
