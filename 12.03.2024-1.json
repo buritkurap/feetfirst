@@ -1,0 +1,25 @@
+{
+    "name": "Christie Burke",
+    "age": 25,
+    "address": {
+        "street": "Bernard Curve",
+        "city": "New Krista",
+        "state": "Minnesota",
+        "zip": "42627"
+    },
+    "contact": {
+        "phone": "341-573-5257",
+        "servicePhone": "800029261"
+    },
+    "birthday": "2000-24-11",
+    "ip": "142.151.29.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Better adult enjoy stage voice throw recently. Clear lawyer election board including herself morning thank. Small environment activity determine direction site child.",
+        "bio": "Couple recently some base art a phone. Office suddenly to so.\nBorn involve police young make very turn. Camera nation seek side.\nType serious young. Coach spend writer hair somebody choice let."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
