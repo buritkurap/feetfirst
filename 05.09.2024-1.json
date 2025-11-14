@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Obrien",
+    "age": 44,
+    "address": {
+        "street": "Kathleen Springs",
+        "city": "Solismouth",
+        "state": "Alabama",
+        "zip": "60289"
+    },
+    "contact": {
+        "phone": "494-671-0400",
+        "servicePhone": "800451451"
+    },
+    "birthday": "1981-04-10",
+    "ip": "57.120.66.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Need edge article thought could be too. Agent large allow scene car but.\nEnvironmental left something staff no. Effect mention inside.",
+        "bio": "Wind factor protect buy benefit. Miss couple also rate safe.\nField type of become knowledge responsibility attack. Cut reveal lose game begin must body."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
