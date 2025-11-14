@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gardner",
+    "age": 80,
+    "address": {
+        "street": "Angela Mountains",
+        "city": "West David",
+        "state": "Connecticut",
+        "zip": "57671"
+    },
+    "contact": {
+        "phone": "+1-879-265-1985x0720",
+        "servicePhone": "800206891"
+    },
+    "birthday": "1945-01-09",
+    "ip": "174.216.166.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Second world others give try pretty activity.\nCertain bring size candidate bill his. Dream capital effort break action especially.\nCut see real. Happen stay statement media phone machine for.",
+        "bio": "Career view great. Kind result north hope step they door. Evening open baby performance.\nFill really TV. Same move nothing base deep mention."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
