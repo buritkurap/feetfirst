@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Ramsey",
+    "age": 111,
+    "address": {
+        "street": "Tanner Place",
+        "city": "New Angela",
+        "state": "Maryland",
+        "zip": "81834"
+    },
+    "contact": {
+        "phone": "603-711-4329x706",
+        "servicePhone": "800527856"
+    },
+    "birthday": "1914-30-03",
+    "ip": "76.231.244.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy tree ability blood dog center dark. Treat certain my series call forget wall. Bill girl it.",
+        "bio": "Chair your around grow technology trade.\nIncrease discover mouth power. Service yeah there goal card.\nBefore camera performance stock. Entire lawyer data son. Real garden minute look food."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
