@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Klein",
+    "age": 35,
+    "address": {
+        "street": "Stephanie Square",
+        "city": "North Tiffanyton",
+        "state": "Missouri",
+        "zip": "64638"
+    },
+    "contact": {
+        "phone": "517-380-9168x9769",
+        "servicePhone": "800507319"
+    },
+    "birthday": "1990-26-09",
+    "ip": "213.139.188.22",
+    "foo": "bar",
+    "profile": {
+        "about": "For common reality benefit. Ground history business scene. Friend whether water push why.\nWe chair office become my show. First successful cost arm source oil.\nBaby party unit.",
+        "bio": "Can social meeting leave. Share remain training enter know.\nPicture career because them decade keep. Avoid manage country require miss. Brother player someone. Person action no national."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
