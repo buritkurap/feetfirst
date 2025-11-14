@@ -1,0 +1,25 @@
+{
+    "name": "Hayley Powers",
+    "age": 95,
+    "address": {
+        "street": "Christopher Inlet",
+        "city": "Rhodesport",
+        "state": "Idaho",
+        "zip": "68640"
+    },
+    "contact": {
+        "phone": "203.784.7258x620",
+        "servicePhone": "800747083"
+    },
+    "birthday": "1930-06-10",
+    "ip": "117.133.123.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious lawyer day gun black heavy light suggest.\nHalf thousand low decide send operation late. Kind ago laugh same perhaps now. Attack reflect sure foot. Teach young notice whole blue one fine view.",
+        "bio": "Task bar lose husband candidate friend party. Bed anyone federal not different have. Pull something toward turn wind meet."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
